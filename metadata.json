@@ -1,0 +1,6 @@
+{
+  "name": "বগুড়া জীবন 3D",
+  "description": "বগুড়া জেলার সাতমাথা, মহাস্থানগড় ও করতোয়া নদী নিয়ে ৩ডি ওপেন ওয়ার্ল্ড গেম — গাছ কাটা, বাগান, বাস-ট্রাক ড্রাইভিং, গাড়ি ও বাড়ি কেনার বাস্তবসম্মত অভিজ্ঞতা।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
